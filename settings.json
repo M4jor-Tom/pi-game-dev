@@ -2,6 +2,9 @@
   "defaultThinkingLevel": "xhigh",
   "defaultProjectTrust": "ask",
   "enableSkillCommands": true,
+  "skills": [
+    "git/github.com/gamedev-skills/awesome-gamedev-agent-skills/router"
+  ],
   "packages": [
     "git:github.com/obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195",
     "git:github.com/DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356",
@@ -28,7 +31,9 @@
       "extensions": [],
       "prompts": [],
       "themes": []
-    }
+    },
+    "git:github.com/gamedev-skills/awesome-gamedev-agent-skills@9ca5296b219049c5b68494e1f3c274ead6d727b3",
+    "git:github.com/M4jor-Tom/claude-ontology-skill@13bfe0ce8c46fbd3d77e9faf94ebeb6ba4f5bab3"
   ],
   "lastChangelogVersion": "0.85.1",
   "theme": "dark"
