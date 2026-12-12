@@ -3,15 +3,15 @@
   "defaultProjectTrust": "ask",
   "enableSkillCommands": true,
   "packages": [
-    "git:github.com/obra/superpowers@22f0b463e7a5e579904dd6211a520321035526f7",
-    "git:github.com/DietrichGebert/ponytail@96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
-    "npm:pi-hermes-memory@0.11.0",
+    "git:github.com/obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195",
+    "git:github.com/DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "npm:pi-hermes-memory@0.13.0",
     "npm:pi-mcp-adapter@7.0.1",
-    "npm:pi-subagents@0.89.0",
-    "npm:pi-workspace-history@0.5.2",
+    "npm:pi-subagents@0.90.0",
+    "npm:pi-workspace-history@0.5.3",
     "npm:pi-ultra-compact@1.3.0",
     {
-      "source": "git:github.com/anthropics/claude-plugins-official@e6143c9807a001832badb63e89d58ffe25d542ec",
+      "source": "git:github.com/anthropics/claude-plugins-official@c976f697a0dd0ea98e9836908c6954f490674239",
       "skills": [
         "plugins/frontend-design/skills",
         "plugins/claude-md-management/skills"
@@ -21,7 +21,7 @@
       "themes": []
     },
     {
-      "source": "git:github.com/nextlevelbuilder/ui-ux-pro-max-skill@e59ff376a41f7ca47b7541ad5c116495cbade3ee",
+      "source": "git:github.com/nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075",
       "skills": [
         ".claude/skills"
       ],
